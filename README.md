@@ -1,12 +1,30 @@
-# Negozio Sprint — Prezzo giusto, annuncio pronto, niente svendite
+# 🛍️ Negozio Sprint — A quanto lo vendo?
 
-![Negozio Sprint](assets/copertina.svg)
+![Volantino Negozio Sprint](assets/volantino.svg)
+
+## Prezzo giusto. Annuncio pronto. Niente svendite.
+
+### 💶 In arrivo a **6,79 €** una volta sola
+
+Niente abbonamento. Licenza personale.
 
 **Vendi su Vinted, eBay, Subito, Facebook Marketplace o Instagram e ogni volta non sai che prezzo mettere?**
 
-Negozio Sprint è un'app web semplice che ti aiuta a decidere il prezzo senza andare a caso e senza fogli di calcolo complicati.
+Negozio Sprint ti mostra **tre prezzi chiari** dai comparabili reali, ti prepara l'annuncio e ti segue per 14 giorni senza farti svendere.
 
-> 🚧 **Stato: in arrivo.** La vendita non è ancora attiva. Questo repository è solo la vetrina per capire se il prodotto interessa: qui non c'è il codice dell'app. Se ti interessa, lascia una ⭐ stella a questo repository e scrivi un commento nella issue **"Ti interessa Negozio Sprint?"**.
+| Esempio vero: AirPods Pro 2 | Prezzo |
+|---|---:|
+| ⚡ Vendita veloce | **74,99 €** |
+| 🎯 Prezzo medio | **89,99 €** |
+| 💰 Prezzo massimo | **102,99 €** |
+
+### ⭐ Ti interessa? [Commenta qui: "Ti interessa Negozio Sprint?"](https://github.com/gabrielebriviotn-wq/negozio-sprint-vetrina/issues/1)
+
+Lascia anche una ⭐ stella a questo repository: così capiamo se vale la pena farlo partire.
+
+> 🚧 **Stato: in arrivo.** La vendita non è ancora attiva. Questo repository è solo la vetrina per capire se il prodotto interessa: qui non c'è il codice dell'app.
+
+---
 
 ## Come funziona
 

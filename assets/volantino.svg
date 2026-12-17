@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1754" viewBox="0 0 1240 1754" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1240" height="1754" fill="#fff8ee"/>
+  <ellipse cx="150" cy="60" rx="500" ry="360" fill="#fde6c8"/>
+  <ellipse cx="1175" cy="40" rx="275" ry="260" fill="#fce0aa"/>
+  <ellipse cx="1165" cy="1660" rx="285" ry="240" fill="#fde0cd"/>
+  <rect x="370" y="70" width="500" height="75" rx="38" fill="#ffffff"/>
+  <text x="620" y="120" text-anchor="middle" font-size="36" font-weight="700" fill="#172033">PER CHI VENDE ONLINE</text>
+  <text x="620" y="285" text-anchor="middle" font-size="118" font-weight="800"><tspan fill="#172033">Negozio</tspan><tspan fill="#ff5a3c">Sprint</tspan></text>
+  <text x="620" y="415" text-anchor="middle" font-size="92" font-weight="800" fill="#172033">A quanto lo vendo?</text>
+  <text x="620" y="500" text-anchor="middle" font-size="46" fill="#5c677a">Tre prezzi chiari. Annuncio pronto.</text>
+  <text x="620" y="560" text-anchor="middle" font-size="46" fill="#5c677a">Niente svendite.</text>
+  <text x="620" y="650" text-anchor="middle" font-size="38" font-weight="700" fill="#ff5a3c">ESEMPIO VERO · AirPods Pro 2</text>
+
+  <g>
+    <rect x="110" y="675" width="1020" height="150" rx="36" fill="#ffffff" stroke="#f0cdaf" stroke-width="3"/>
+    <circle cx="170" cy="732" r="15" fill="#008c5a"/>
+    <text x="205" y="745" font-size="36" font-weight="700" fill="#5c677a">VENDITA VELOCE</text>
+    <text x="155" y="812" font-size="72" font-weight="800" fill="#172033">74,99 €</text>
+    <text x="1080" y="790" text-anchor="end" font-size="34" fill="#5c677a">più in fretta</text>
+  </g>
+  <g>
+    <rect x="110" y="847" width="1020" height="150" rx="36" fill="#ff5a3c"/>
+    <circle cx="170" cy="904" r="15" fill="#ffffff"/>
+    <text x="205" y="917" font-size="36" font-weight="700" fill="#ffe1d2">PREZZO MEDIO</text>
+    <text x="155" y="984" font-size="72" font-weight="800" fill="#ffffff">89,99 €</text>
+    <text x="1080" y="962" text-anchor="end" font-size="34" fill="#ffffff">il riferimento</text>
+  </g>
+  <g>
+    <rect x="110" y="1019" width="1020" height="150" rx="36" fill="#ffffff" stroke="#f0cdaf" stroke-width="3"/>
+    <circle cx="170" cy="1076" r="15" fill="#f5a500"/>
+    <text x="205" y="1089" font-size="36" font-weight="700" fill="#5c677a">PREZZO MASSIMO</text>
+    <text x="155" y="1156" font-size="72" font-weight="800" fill="#172033">102,99 €</text>
+    <text x="1080" y="1134" text-anchor="end" font-size="34" fill="#5c677a">se puoi aspettare</text>
+  </g>
+
+  <g font-size="46" font-weight="700" fill="#172033">
+    <circle cx="147" cy="1252" r="38" fill="#172033"/><text x="147" y="1268" text-anchor="middle" font-size="42" fill="#ffffff">1</text>
+    <text x="220" y="1248">Prezzo giusto</text>
+    <text x="220" y="1302" font-size="34" font-weight="400" fill="#5c677a">dai comparabili reali, ripuliti dagli accessori</text>
+    <circle cx="147" cy="1356" r="38" fill="#172033"/><text x="147" y="1372" text-anchor="middle" font-size="42" fill="#ffffff">2</text>
+    <text x="220" y="1352">Annuncio pronto</text>
+    <text x="220" y="1406" font-size="34" font-weight="400" fill="#5c677a">titolo, descrizione e campi da copiare</text>
+    <circle cx="147" cy="1460" r="38" fill="#172033"/><text x="147" y="1476" text-anchor="middle" font-size="42" fill="#ffffff">3</text>
+    <text x="220" y="1456">Strategia 14 giorni</text>
+    <text x="220" y="1510" font-size="34" font-weight="400" fill="#5c677a">quando abbassare, senza svendere</text>
+  </g>
+
+  <rect x="110" y="1545" width="1020" height="120" rx="36" fill="#172033"/>
+  <text x="160" y="1622" font-size="44" fill="#ffe1d2">Solo</text>
+  <text x="285" y="1632" font-size="84" font-weight="800" fill="#ffffff">6,79 €</text>
+  <text x="640" y="1622" font-size="34" fill="#ffe1d2">una volta sola</text>
+  <text x="620" y="1718" text-anchor="middle" font-size="31" font-weight="700" fill="#172033">github.com/gabrielebriviotn-wq/negozio-sprint-vetrina</text>
+  <text x="620" y="1748" text-anchor="middle" font-size="26" fill="#5c677a">Nessuna promessa di vendita o guadagno.</text>
+</svg>
