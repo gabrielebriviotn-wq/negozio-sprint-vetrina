@@ -44,7 +44,7 @@ In più: annuncio pronto con campi da copiare in ordine, export guidato verso l'
 
 ## Prezzo previsto
 
-**Lancio: 9,99 €** invece di 19,99 €. Pagamento una volta sola, nessun abbonamento, licenza personale.
+**Lancio: 6,79 €** invece di 19,99 €. Pagamento una volta sola, nessun abbonamento, licenza personale.
 
 ## Limiti onesti
 
