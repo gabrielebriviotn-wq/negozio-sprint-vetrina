@@ -78,3 +78,29 @@ In più: annuncio pronto con campi da copiare in ordine, export guidato verso l'
 - 💬 Commenta nella issue **"Ti interessa Negozio Sprint?"**: dicci su quale app vendi e cosa vendi di solito.
 
 Se l'interesse c'è, la vendita parte presto e qui troverai il link ufficiale.
+
+
+---
+
+## Aggiornamento del 28/12/2026
+
+**Ultimo aggiornamento: 28/12/2026.**
+
+**Prezzo: 6,79 € una volta sola**, senza abbonamento, con licenza personale. Il collegamento per l'acquisto non è ancora pubblicato in questa vetrina: quando sarà attivo, sarà indicato qui in modo esplicito.
+
+### Funzioni reali di Negozio Sprint
+
+- **Valutazione del prezzo:** tre proposte (vendita veloce, prezzo medio e prezzo massimo) in base ai comparabili disponibili: per Vinted l'app legge annunci attivi pubblici, per gli altri marketplace guida l'inserimento manuale dei prezzi confrontabili, con avviso quando i dati sono pochi o molto dispersi.
+- **Annuncio pronto:** titolo, descrizione e hashtag generati dalle informazioni inserite, pronti da copiare e adattare al marketplace scelto.
+- **Strategia 14 giorni:** calendario con azioni suggerite per foto, risposte, ribassi ragionati e rilancio, senza promesse di vendita.
+- **Calcolatore del netto:** stima di commissioni, spedizione e margine in base ai valori inseriti dall'utente.
+- **Inventario locale e progressi:** salvataggio degli oggetti e dei progressi nel browser del dispositivo, senza account e senza invio dei dati a un server.
+- **Uso offline:** dopo il primo caricamento, l'app può essere usata anche senza connessione.
+
+Negozio Sprint non pubblica automaticamente gli annunci, non accede agli account dei marketplace e non garantisce vendite, prezzi o tempi di vendita.
+
+### Collegamenti chiari
+
+- [Pagina della vetrina nel repository](https://github.com/gabrielebriviotn-wq/negozio-sprint-vetrina/blob/main/index.html)
+- [Commenta se ti interessa Negozio Sprint](https://github.com/gabrielebriviotn-wq/negozio-sprint-vetrina/issues/1)
+- [Profilo GitHub di gabrielebriviotn-wq](https://github.com/gabrielebriviotn-wq)
